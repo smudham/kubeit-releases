@@ -353,6 +353,27 @@
                        length="10355937"
                        type="application/octet-stream"/>
         </item>
+        <item>
+            <title>KubeIt 0.7.4</title>
+            <pubDate>Thu, 24 Dec 2026 11:10:23 -0500</pubDate>
+            <sparkle:version>0.7.4</sparkle:version>
+            <sparkle:shortVersionString>0.7.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h2>What's New</h2>
+                <ul>
+                <li>The log viewer opens on the latest lines and keeps following</li>
+                <li>A workload's Pods section in the detail panel follows its pods during a restart</li>
+                <li>New pods and workloads appear in the lists without a manual refresh</li>
+                <li>Typing in a ConfigMap with large JSON values no longer lags</li>
+                <li>Large manifests open in the YAML editor without a pause</li>
+                </ul>
+            ]]></description>
+            <enclosure url="https://github.com/smudham/kubeit-releases/releases/download/v0.7.4/KubeIt.zip"
+                       sparkle:edSignature="e9MjbLtPbyuXapRcaYKVPFufZxIszBQIJmGq0q7GWIaWtyxFCG8iSriJ51odehFqoNkm2/EIyw9CYFYzGXh8BQ=="
+                       length="10237348"
+                       type="application/octet-stream"/>
+        </item>
         <!-- APPCAST_ITEMS -->
     </channel>
 </rss>
